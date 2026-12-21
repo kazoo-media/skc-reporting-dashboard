@@ -251,7 +251,7 @@ footer { margin-top: 60px; border-top: 1px solid var(--skc-border); padding-top:
 <div class="controls-bar">
   <div class="month-nav">
     <button id="prevMonthBtn" onclick="changeMonth(1)">&#8592;</button>
-    <div class="month-label" id="monthLabel">December 2026 (1–13)</div>
+    <div class="month-label" id="monthLabel">December 2026 (1–20)</div>
     <button id="nextMonthBtn" onclick="changeMonth(-1)" disabled>&#8594;</button>
   </div>
   <div class="tab-toggle">
@@ -261,7 +261,7 @@ footer { margin-top: 60px; border-top: 1px solid var(--skc-border); padding-top:
     <button onclick="setTab('psu4827', this)">Est. 4827 PSU vs NWMS</button>
     <button onclick="setTab('res4873', this)">Residential Host Family</button>
   </div>
-  <div class="data-note" id="dataNote">Data through December 13, 2026</div>
+  <div class="data-note" id="dataNote">Data through December 20, 2026</div>
 </div>
 
 <div class="wrap">
@@ -436,19 +436,19 @@ footer { margin-top: 60px; border-top: 1px solid var(--skc-border); padding-top:
   <div class="kpi-strip" id="res4873-kpis"></div>
 
   <div class="note-banner pending">
-    <strong>📅 Flight to date:</strong> Cumulative totals for Nov 25 – Dec 13, 2026 (19 of 21 flight days); the flight ends Dec 15 and will be finalized in the wrap report. Google figures are Search clicks and Google Ads conversions; Meta is optimized to landing page views, and link clicks are shown as Meta's clicks. Budgets are the lifetime budgets set in each platform ($510 Google, $725 Meta); the media plan budgeted $600 and $900.
+    <strong>📅 Final flight:</strong> Full-flight totals for Nov 25 – Dec 15, 2026 (all 21 days), pulled Dec 21; both campaigns have completed. Google figures are Search clicks and Google Ads conversions; Meta is optimized to landing page views, and link clicks are shown as Meta's clicks. Budgets are the lifetime budgets set in each platform ($510 Google, $725 Meta); the media plan budgeted $600 and $900.
   </div>
 
   <div class="platform-grid" id="res4873-cards"></div>
 
   <div class="mom-section">
-    <div class="mom-header"><h3>📊 Channel Performance Comparison — Flight to Date</h3></div>
+    <div class="mom-header"><h3>📊 Channel Performance Comparison — Full Flight</h3></div>
     <div class="mom-body"><table class="mom-table" id="res4873-table"></table></div>
   </div>
 
   <div class="chart-card">
     <h3>Spend by Channel</h3>
-    <p class="chart-sub">Budget distribution across Meta &amp; Google Search — flight to date</p>
+    <p class="chart-sub">Budget distribution across Meta &amp; Google Search — full flight</p>
     <div class="chart-box"><canvas id="chart-res4873"></canvas></div>
   </div>
 </div>
@@ -506,7 +506,7 @@ footer { margin-top: 60px; border-top: 1px solid var(--skc-border); padding-top:
 // ─────────────────────────────────────────────
 // DATA
 // ─────────────────────────────────────────────
-const MONTHS = ['March 2026', 'April 2026', 'May 2026', 'June 2026 (1–29)', 'July 2026', 'August 2026', 'September 2026', 'October 2026', 'November 2026', 'December 2026 (1–13)'];
+const MONTHS = ['March 2026', 'April 2026', 'May 2026', 'June 2026 (1–29)', 'July 2026', 'August 2026', 'September 2026', 'October 2026', 'November 2026', 'December 2026 (1–20)'];
 let currentMonthIdx = 9; // December = index 9
 let currentTab = 'youth';
 let currentAdSection = 'youth';
@@ -632,15 +632,15 @@ const youthMonthly = [
     ]
   },
   {
-    month: 'December 2026 (1–13)', impr: 10054, clicks: 736, spend: 448.26, conv: 147.79, cpc: 0.61,
-    ctr: 7.32, costConv: 3.03,
+    month: 'December 2026 (1–20)', impr: 13222, clicks: 1060, spend: 629.94, conv: 219.74, cpc: 0.59,
+    ctr: 8.02, costConv: 2.87,
     campaigns: [
-      { name: 'Youth – KC Soccer Camps', impr: 544, clicks: 55, ctr: '10.11%', spend: 35.80, conv: 5.99, costConv: 5.98, cpc: 0.65, budget: '$2.38/day', audience: 'Youth Sports Families', status: 'High Efficiency' },
-      { name: 'Youth – Sporting Stripes', impr: 1457, clicks: 242, ctr: '16.61%', spend: 142.69, conv: 110.51, costConv: 1.29, cpc: 0.59, budget: '$7.70/day', audience: 'Youth Sports Families', status: 'Best Value' },
-      { name: 'Youth – Sporting Stars', impr: 695, clicks: 110, ctr: '15.83%', spend: 72.57, conv: 26.37, costConv: 2.75, cpc: 0.66, budget: '$4.11/day', audience: 'Youth Sports Families', status: 'Strong' },
+      { name: 'Youth – KC Soccer Camps', impr: 849, clicks: 81, ctr: '9.54%', spend: 46.51, conv: 5.99, costConv: 7.76, cpc: 0.57, budget: '$2.38/day', audience: 'Youth Sports Families', status: 'Strong' },
+      { name: 'Youth – Sporting Stripes', impr: 2027, clicks: 352, ctr: '17.37%', spend: 199.71, conv: 166.96, costConv: 1.20, cpc: 0.57, budget: '$7.70/day', audience: 'Youth Sports Families', status: 'Best Value' },
+      { name: 'Youth – Sporting Stars', impr: 998, clicks: 163, ctr: '16.33%', spend: 102.91, conv: 39.37, costConv: 2.61, cpc: 0.63, budget: '$4.11/day', audience: 'Youth Sports Families', status: 'Strong' },
       { name: 'Youth – Tourneys', impr: 0, clicks: 0, ctr: '—', spend: 0.00, conv: 0, costConv: null, cpc: 0, budget: 'Paused', audience: 'Youth Athletes', status: 'Paused' },
-      { name: 'Sporting City – Soccer Team', impr: 1143, clicks: 149, ctr: '13.04%', spend: 60.09, conv: 0.59, costConv: 101.85, cpc: 0.40, budget: '$3.48/day', audience: 'Soccer Fans & SKC Supporters', status: 'Needs Attention' },
-      { name: 'Sporting Rec League', impr: 6215, clicks: 180, ctr: '2.90%', spend: 137.11, conv: 4.33, costConv: 31.67, cpc: 0.76, budget: '$7.70/day', audience: 'Soccer Fans & SKC Supporters', status: 'Needs Attention' },
+      { name: 'Sporting City – Soccer Team', impr: 1717, clicks: 196, ctr: '11.42%', spend: 82.63, conv: 0.59, costConv: 140.05, cpc: 0.42, budget: '$3.48/day', audience: 'Soccer Fans & SKC Supporters', status: 'Needs Attention' },
+      { name: 'Sporting Rec League', impr: 7631, clicks: 268, ctr: '3.51%', spend: 198.18, conv: 6.83, costConv: 29.02, cpc: 0.74, budget: '$7.70/day', audience: 'Soccer Fans & SKC Supporters', status: 'Needs Attention' },
     ]
   }
 ];
@@ -757,17 +757,17 @@ const argyleMonthly = [
     status: 'Needs Attention', note: 'Full-month November actuals (Google Ads custom range Nov 1–30). Holidays - Corporate drove all 15.36 November conversions ($20.02 CPA) before it was paused around Nov 16. NPO (Gala) and Evergreen, re-enabled mid-month, spent $245.50 on 12,072 impressions with no November conversions, so blended CPA finished at $36.01. Asset-group clicks are estimated: Holidays - Corporate keeps its 81 Nov 1–15 clicks and the remainder is split by impression share. Est. 4838 Meta campaign completed Nov 30 with 955 landing page views at $0.45/LPV ($425.00 spend).'
   },
   {
-    month: 'December 2026 (1–13)', impr: 21327, clicks: 187, spend: 300.08, conv: 3.0, cpc: 1.60,
-    ctr: 0.88, costConv: 100.03,
+    month: 'December 2026 (1–20)', impr: 29986, clicks: 346, spend: 531.41, conv: 7.0, cpc: 1.54,
+    ctr: 1.15, costConv: 75.92,
     assetGroups: [
-      { name: 'Evergreen', impr: 13498, clicks: 118, ctr: '0.87%', spend: 206.60, conv: 1.0, costConv: 206.60, status: 'Active' },
+      { name: 'Evergreen', impr: 22157, clicks: 277, ctr: '1.25%', spend: 437.93, conv: 5.0, costConv: 87.59, status: 'Active' },
       { name: 'Holidays - Corporate', impr: 0, clicks: 0, ctr: '—', spend: 0, conv: 0, costConv: null, status: 'Paused' },
       { name: 'WorldCup Event Space', impr: 0, clicks: 0, ctr: '—', spend: 0, conv: 0, costConv: null, status: 'Paused' },
       { name: 'Corporate Events', impr: 0, clicks: 0, ctr: '—', spend: 0, conv: 0, costConv: null, status: 'Paused' },
       { name: 'Weddings', impr: 0, clicks: 0, ctr: '—', spend: 0, conv: 0, costConv: null, status: 'Paused' },
       { name: 'NPO (Gala)', impr: 7829, clicks: 69, ctr: '0.88%', spend: 93.49, conv: 2.0, costConv: 46.75, status: 'Active' },
     ],
-    status: 'Needs Attention', note: 'Dec 1–13 — NPO (Gala) and Evergreen remain the only active asset groups. Conversions are still 3.00, all from Dec 1–6 (NPO 2.00, Evergreen 1.00), while spend rose to $300.08, so blended CPA climbed to $100.03. Evergreen now takes 63% of impressions and $206.60 of spend for one conversion. Holidays - Corporate remains paused. Asset-group clicks are estimated by impression share (the asset-group report shows interactions, not clicks). Est. 4861 Meta campaign (Dec): 904 landing page views at $0.21/LPV on $187.69 of its $425 lifetime budget.'
+    status: 'Needs Attention', note: 'Dec 1–20 — Google Ads now shows Argyle – 2026 as Ended. Evergreen picked up 4 conversions Dec 14–20 (5.00 for the month), lifting December to 7.00 conversions on $531.41, so blended CPA improved from $100.03 (Dec 1–13) to $75.92. Evergreen carried 74% of impressions (22,157 of 29,986) and $437.93 of spend at $87.59/conv; NPO (Gala) is now paused and holds at 2.00 conversions ($46.75/conv). Holidays - Corporate remains paused. Asset-group clicks are estimated (NPO holds its Dec 1–13 estimate; the remainder goes to Evergreen) because the asset-group report shows interactions, not clicks. Est. 4861 Meta campaign (Dec): 1,416 landing page views at $0.20/LPV on $288.38 of its $425 lifetime budget.'
   }
 ];
 
@@ -790,7 +790,7 @@ const argyleMetaMonthly = [
   { month: 'September 2026', campaign: 'Est. 4773', lpv: 2789, reach: 44604, spend: 637.36, cpl: 0.23, status: 'Completed Sep 30' },
   { month: 'October 2026', campaign: 'Est. 4793', lpv: 2561, reach: 28703, spend: 574.67, cpl: 0.22, status: 'Completed Oct 31' },
   { month: 'November 2026', campaign: 'Est. 4838', lpv: 955, reach: 35953, spend: 425.00, cpl: 0.45, status: 'Completed Nov 30' },
-  { month: 'December 2026 (1–13)', campaign: 'Est. 4861', lpv: 904, reach: 12525, spend: 187.69, cpl: 0.21, status: 'Active' },
+  { month: 'December 2026 (1–20)', campaign: 'Est. 4861', lpv: 1416, reach: 17495, spend: 288.38, cpl: 0.20, status: 'Active' },
 ];
 
 let currentArgyleMomTab = 'google';
@@ -952,17 +952,17 @@ function renderArgyle(mIdx) {
       <div><div class="plat-name">Meta / Facebook</div><div class="plat-sub">Argyle Events — 5 Campaigns</div></div>
     </div>
     <div class="card-body">
-      <div class="metric-row"><span class="m-label">Impressions</span><span class="m-value">19,021<span class="m-sub">Reach: 12,525 · Dec 1–13</span></span></div>
-      <div class="metric-row"><span class="m-label">Landing Page Views</span><span class="m-value" style="color:var(--skc-good)">904<span class="m-sub">Primary conversion event</span></span></div>
-      <div class="metric-row"><span class="m-label">Cost per LPV</span><span class="m-value">$0.21<span class="m-sub">Est. 4861 — Dec 1–13</span></span></div>
-      <div class="metric-row"><span class="m-label">Total Spend</span><span class="m-value" style="color:var(--skc-gold)">$187.69</span></div>
+      <div class="metric-row"><span class="m-label">Impressions</span><span class="m-value">29,661<span class="m-sub">Reach: 17,495 · Dec 1–20</span></span></div>
+      <div class="metric-row"><span class="m-label">Landing Page Views</span><span class="m-value" style="color:var(--skc-good)">1,416<span class="m-sub">Primary conversion event</span></span></div>
+      <div class="metric-row"><span class="m-label">Cost per LPV</span><span class="m-value">$0.20<span class="m-sub">Est. 4861 — Dec 1–20</span></span></div>
+      <div class="metric-row"><span class="m-label">Total Spend</span><span class="m-value" style="color:var(--skc-gold)">$288.38</span></div>
       <div style="margin-top:12px;border-top:1px solid var(--skc-border);padding-top:10px">
         <div style="font-size:10px;font-weight:700;color:var(--skc-muted);text-transform:uppercase;letter-spacing:.05em;margin-bottom:8px">Campaign Breakdown</div>
         <div style="font-size:11px;margin-bottom:4px;display:flex;justify-content:space-between;align-items:center">
           <span style="font-weight:600">Est. 4861 – Argyle Events (Dec)</span>
           <span class="status-pill pill-good">Active</span>
         </div>
-        <div style="font-size:11px;color:var(--skc-muted);margin-bottom:10px">904 LPVs · $0.21/LPV · $187.69 spend · 19,021 impr · 12,525 reach · Dec 1–13 ($425 lifetime budget, ends Dec 31)</div>
+        <div style="font-size:11px;color:var(--skc-muted);margin-bottom:10px">1,416 LPVs · $0.20/LPV · $288.38 spend · 29,661 impr · 17,495 reach · Dec 1–20 ($425 lifetime budget, ends Dec 31)</div>
         <div style="font-size:11px;margin-bottom:4px;display:flex;justify-content:space-between;align-items:center">
           <span style="font-weight:600">Est. 4838 – Argyle Events (Nov)</span>
           <span class="status-pill pill-warn">Completed Nov 30</span>
@@ -1051,9 +1051,9 @@ function renderArgyle(mIdx) {
     </tr>`;
   }).join('')}
   <tr style="font-weight:800;background:var(--skc-light)">
-    <td>YTD Total</td><td style="color:var(--skc-muted);font-weight:400">Mar–Dec 13, 2026</td>
-    <td>${fmt.n(242136)}</td><td>${fmt.n(3767)}</td><td>—</td><td>${fmt.d(4484.46)}</td>
-    <td style="color:var(--skc-good);font-weight:700">146.47</td><td>${fmt.d(30.62)}</td><td>—</td>
+    <td>YTD Total</td><td style="color:var(--skc-muted);font-weight:400">Mar–Dec 20, 2026</td>
+    <td>${fmt.n(250795)}</td><td>${fmt.n(3926)}</td><td>—</td><td>${fmt.d(4715.79)}</td>
+    <td style="color:var(--skc-good);font-weight:700">150.47</td><td>${fmt.d(31.34)}</td><td>—</td>
   </tr>
   </tbody>`;
 
@@ -1079,7 +1079,7 @@ function renderArgyle(mIdx) {
   </tbody>`;
 
   renderInsights('argyle-insights', [
-    `<strong>YTD (Mar–Dec 13):</strong> ${fmt.n(242136)} impressions · ${fmt.n(3767)} clicks · ${fmt.d(4484.46)} spend · <span class="hi-good">146.47 conversions</span> at ${fmt.d(30.62)} avg cost/conv.`,
+    `<strong>YTD (Mar–Dec 20):</strong> ${fmt.n(250795)} impressions · ${fmt.n(3926)} clicks · ${fmt.d(4715.79)} spend · <span class="hi-good">150.47 conversions</span> at ${fmt.d(31.34)} avg cost/conv.`,
     mIdx === 2 ? `<strong>May concern:</strong> <span class="hi-warn">WorldCup Event Space impressions jumped 4x (5,732 → 23,338) but CTR collapsed to 0.69%</span> — algorithm is reaching lower-intent audience. Hold budget at $13/day until resolved.` : '',
     mIdx === 1 ? `<strong>April breakout:</strong> <span class="hi-good">CPA improved 71% MoM ($108.79 → $31.21)</span> and conversions grew 5.4x.` : '',
     `<strong>Corporate Events</strong> is the most efficient asset group — <span class="hi-good">$15.69/conv in May</span>. Recommend expanding search themes here.`,
@@ -1360,12 +1360,12 @@ function renderPsu4827() {
   });
 }
 
-// ── EST. 4873 RESIDENTIAL HOST FAMILY (flight Nov 25 – Dec 15, 2026; data Nov 25 – Dec 13, pulled Dec 14) ──
+// ── EST. 4873 RESIDENTIAL HOST FAMILY (flight Nov 25 – Dec 15, 2026; FINAL full-flight data, pulled Dec 21) ──
 const res4873 = {
-  through: 'Dec 13, 2026', flightDays: 21, daysElapsed: 19,
+  through: 'Dec 15, 2026', flightDays: 21, daysElapsed: 21,
   plan: { lpv: '1,500 – 2,500', clicks: '200 – 400', budget: 1500 },
-  meta:   { name: 'Est. 4873 SKC Academy Program', impr: 81754, reach: 42818, freq: 1.91, linkClicks: 2121, allClicks: 3746, lpv: 1731, spend: 672.71, budget: 725 },
-  google: { name: 'Est. 4873 SKC - Residential 2026', impr: 10748, clicks: 280, conv: 3.33, spend: 426.22, budget: 510 },
+  meta:   { name: 'Est. 4873 SKC Academy Program', impr: 88845, reach: 45495, freq: 1.95, linkClicks: 2279, allClicks: 4003, lpv: 1864, spend: 724.88, budget: 725 },
+  google: { name: 'Est. 4873 SKC - Residential 2026', impr: 13512, clicks: 334, conv: 3.33, spend: 502.06, budget: 510 },
 };
 res4873.total = {
   impr: res4873.meta.impr + res4873.google.impr,
@@ -1392,10 +1392,10 @@ function renderRes4873() {
   ].map(k => `<div class="kpi-tile"><div class="kpi-val ${k.cls}">${k.val}</div><div class="kpi-label">${k.label}</div></div>`).join('');
 
   renderInsights('res4873-insights', [
-    `<strong>Flight to date (Nov 25 – ${d.through}):</strong> ${fmt.n(t.impr)} impressions and ${fmt.n(t.clicks)} clicks on ${fmt.d(t.spend)} — ${pct(t.spend, t.budget)} of the ${fmt.d(t.budget)} set in-platform with ${d.flightDays - d.daysElapsed} days left.`,
+    `<strong>Final flight (Nov 25 – ${d.through}):</strong> ${fmt.n(t.impr)} impressions and ${fmt.n(t.clicks)} clicks on ${fmt.d(t.spend)} — ${pct(t.spend, t.budget)} of the ${fmt.d(t.budget)} set in-platform; both channels have completed.`,
     `<strong>Meta</strong> delivered <span class="hi-good">${fmt.n(m.lpv)} landing page views at ${fmt.d(m.spend / m.lpv)} each</span>, inside the plan's ${d.plan.lpv} estimate, and reached ${fmt.n(m.reach)} people (${m.freq.toFixed(2)}x frequency).`,
     `<strong>Google Search</strong> drove ${fmt.n(g.clicks)} clicks at a ${fmt.d(g.spend / g.clicks)} CPC (${ctr(g.clicks, g.impr)} CTR), within the plan's ${d.plan.clicks} click estimate, with ${g.conv.toFixed(2)} conversions (<span class="hi-warn">${fmt.d(g.spend / g.conv)} per conversion</span>).`,
-    `<strong>Form submissions</strong> (the primary KPI) are not yet broken out by channel on this tab; the wrap report after Dec 15 will show cost per inquiry by channel.`,
+    `<strong>Form submissions</strong> (the primary KPI) are not yet broken out by channel on this tab; the wrap report will show cost per inquiry by channel.`,
   ]);
 
   const cards = [
